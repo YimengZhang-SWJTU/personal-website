@@ -408,6 +408,10 @@
       grid-template-columns: 42px 148px minmax(0, 1fr);
     }
 
+    .publication--without-thumb {
+      grid-template-columns: 42px minmax(0, 1fr);
+    }
+
     .publication::before,
     .project-item::before {
       width: 32px;
@@ -461,6 +465,12 @@
     .pub-placeholder strong {
       color: var(--accent-2);
       font-size: 14px;
+    }
+
+    .pub-thumb--figure {
+      height: auto;
+      aspect-ratio: auto;
+      align-self: start;
     }
 
     .pub-year {
@@ -770,8 +780,8 @@
       <section class="facts" aria-label="Research facts">
         <h2 data-i18n="facts.heading">At a Glance</h2>
         <ul class="fact-list">
-          <li><strong>31</strong><span data-i18n="facts.publications">publications listed</span></li>
-          <li><strong>20</strong><span data-i18n="facts.first">first- or corresponding-author papers</span></li>
+          <li><strong>34</strong><span data-i18n="facts.publications">publications listed</span></li>
+          <li><strong>23</strong><span data-i18n="facts.first">first- or corresponding-author papers</span></li>
           <li><strong>622</strong><span data-i18n="facts.citations">Google Scholar citations, h-index 12, i10-index 13, July 2026 snapshot</span></li>
           <li><strong>9 + 2</strong><span data-i18n="facts.ip">patents and software copyrights applied or granted</span></li>
         </ul>
@@ -790,6 +800,7 @@
         <p data-i18n="about.body2">
           I received my Ph.D. from Delft University of Technology under Prof. Rudy R. Negenborn and Dr. Bilge Atasoy, and later worked with Prof. Oded Cats and Dr. Shadi Sharif Azadeh on sustainable multimodal passenger transport.
         </p>
+        <p data-i18n="about.railwayTalent">I was selected for the China Railway Society&rsquo;s 9th Railway Young Talent Support Program (2026&ndash;2028).</p>
         <p class="note" data-i18n="teaching.note">One to two doctoral students and several master's students are typically admitted each year. Prospective students can check the <a href="https://scnn7c4bl5hc.feishu.cn/wiki/BcrKw1IIAiA8H8kSPr8cBsr2nhb" target="_blank" rel="noopener">admissions information page</a>.</p>
         <div class="tags" aria-label="Research keywords">
           <span class="tag" data-i18n="tag.or">Operations research</span>
@@ -867,16 +878,55 @@
 
       <section class="section" id="publications">
         <h2 data-i18n="publications.heading">Publications</h2>
-        <p class="lead" data-i18n="publications.lead">Displayed latest first. When available, paper titles open the full-text PDF.</p>
+        <p class="lead" data-i18n="publications.lead">Displayed latest first. Paper titles link to the available full-text PDF or publisher page.</p>
         <p class="note" data-i18n="publications.authorNote">* Corresponding author.</p>
 
         <ol class="pub-list">
+          <li class="publication" data-number="34">
+            <img class="pub-thumb pub-thumb--figure" src="assets/paper-thumbs/maas-research-systematic-review.jpg" alt="Figure 1: PRISMA flow diagram for the Mobility-as-a-Service systematic review" width="760" height="481" loading="lazy">
+            <div>
+              <span class="pub-year">2027</span>
+              <h3><a href="assets/papers/maas-research-systematic-review.pdf" target="_blank" rel="noopener">A decade of Mobility-as-a-Service research: a systematic review of modeling methods, requirement framework, and research agenda</a></h3>
+              <p data-i18n="pub34.citation">Xi H., Hensher D. A., <strong>Zhang Y.*</strong>, Nelson J. D., Waller S. T. <em>Transportation Research Part C: Emerging Technologies</em>, 196: 106189. Published online 30 November 2026.</p>
+              <div class="pub-meta">
+                <a href="https://doi.org/10.1016/j.trc.2026.106189" target="_blank" rel="noopener">DOI</a>
+                <span>Mobility-as-a-Service</span>
+                <span data-i18n="pub34.review">Systematic review</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="publication publication--without-thumb" data-number="33">
+            <div>
+              <span class="pub-year">2027</span>
+              <h3><a href="https://doi.org/10.1007/978-981-92-3570-4_14" target="_blank" rel="noopener">Dynamic Truck-train-drone Routing Under Communication Interference Uncertainty</a></h3>
+              <p data-i18n="pub33.citation">Zhu S., Tan X., Liu Z., <strong>Zhang Y.*</strong>, Gan M., Liu X. In <em>Advancements and Innovations in Smart Transportation</em> (ICSTTE 2025), Lecture Notes in Electrical Engineering, 1672: 161&ndash;168. Published online 14 September 2026.</p>
+              <div class="pub-meta">
+                <span data-i18n="pub33.type">Conference paper</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="publication" data-number="32">
+            <img class="pub-thumb" src="assets/paper-thumbs/dynamic-multimodal-routing-drones-communication-uncertainty.jpg" alt="First page of dynamic multimodal routing with drones under communication uncertainty paper">
+            <div>
+              <span class="pub-year">2026</span>
+              <h3><a href="assets/papers/dynamic-multimodal-routing-drones-communication-uncertainty.pdf" target="_blank" rel="noopener">Dynamic Multimodal Routing With Drones Under Communication Uncertainty in Emergency Logistics: A Hybrid Reinforcement Learning&ndash;Heuristic Approach</a></h3>
+              <p data-i18n="pub32.citation"><strong>Zhang Y.</strong>, Zhu S., Li Y., Tan X., Liu Z., Tang H., Gan M., Liu X., Ai R. <em>IET Intelligent Transport Systems</em>, 20(1): e70302. Published online 19 August 2026. Co-first author.</p>
+              <div class="pub-meta">
+                <a href="https://doi.org/10.1049/itr2.70302" target="_blank" rel="noopener">DOI</a>
+                <span>Emergency logistics</span>
+                <span>Drone routing</span>
+              </div>
+            </div>
+          </li>
+
           <li class="publication" data-number="31">
             <img class="pub-thumb" src="assets/paper-thumbs/soft-target-dispatch-transit-uncertain-passenger-arrivals.jpg" alt="First page of soft-target dispatch strategies for transit services paper">
             <div>
               <span class="pub-year">2026</span>
               <h3><a href="assets/papers/soft-target-dispatch-transit-uncertain-passenger-arrivals.pdf" target="_blank" rel="noopener">Soft-target dispatch strategies for transit services with uncertain passenger arrivals</a></h3>
-              <p>Wang S., Fan W., Yan X., Xu M., <strong>Zhang Y.</strong>, Zhang Z. <em>Transportmetrica A: Transport Science</em>, online first.</p>
+              <p>Wang S., Fan W., Yan X., Xu M., <strong>Zhang Y.</strong>, Zhang Z. <em>Transportmetrica A: Transport Science</em>, published online 8 July 2026.</p>
               <div class="pub-meta">
                 <a href="https://doi.org/10.1080/23249935.2026.2699985" target="_blank" rel="noopener">DOI</a>
                 <span>Transit dispatching</span>
@@ -904,7 +954,7 @@
             <div>
               <span class="pub-year">2026</span>
               <h3><a href="assets/papers/intermodal-coopetition-review.pdf" target="_blank" rel="noopener" data-i18n="pub29.title">Review of Intermodal Transport Coopetition Methods with Multi-Agent Participation (面向多主体参与的多式联运竞合方法研究综述)</a></h3>
-              <p data-i18n="pub29.citation">Gan M., Tan X., Luo X., <strong>Zhang Y.*</strong>, Zhu S., Ding W., Liu X., Ma L. <em>Journal of Transportation Engineering and Information</em>, online first.</p>
+              <p data-i18n="pub29.citation">Gan M., Tan X., Luo X., <strong>Zhang Y.*</strong>, Zhu S., Ding W., Liu X., Ma L. <em>Journal of Transportation Engineering and Information</em>, 24(5): 60&ndash;80.</p>
               <div class="pub-meta">
                 <a href="https://doi.org/10.19961/j.cnki.1672-4747.2026.01.015" target="_blank" rel="noopener">DOI</a>
                 <span>Intermodal coopetition</span>
@@ -1509,6 +1559,7 @@
           <article class="text-card">
             <h3 data-i18n="honors.selected.title">Selected Honors</h3>
             <ul class="list">
+              <li data-i18n="honors.railwayTalent">Selected for the 9th Railway Young Talent Support Program, China Railway Society (2026&ndash;2028). <a href="https://www.crs.org.cn/kjjltzgg/37689.jhtml" target="_blank" rel="noopener">Official announcement</a></li>
               <li data-i18n="honors.item1">Sichuan Tianfu Emei Program Young Talent (formerly Provincial Young Thousand Talents), 2025.</li>
               <li data-i18n="honors.item2">Best Academic Paper Award, 103rd Transportation Research Board Annual Meeting, 2024. <a href="assets/files/TRB_103rd_Best_Academic_Paper_Award.pdf">Certificate</a></li>
               <li data-i18n="honors.item3">Selected for SWJTU 2024 Talent Faculty Training Series "Qingmiao Program".</li>
@@ -1572,7 +1623,7 @@
   <footer class="footer">
     <div class="footer-inner">
       <span class="footer-meta">
-        <span data-i18n="footer.updated">© 2026 Yimeng Zhang. Last updated July 2026.</span>
+        <span data-i18n="footer.updated">© 2026 Yimeng Zhang. Last updated December 2026.</span>
         <span class="visitor-counter" aria-label="Visitor statistics">
           <span id="busuanzi_container_site_uv"><span data-i18n="footer.visitors">Visitors</span>: <span id="busuanzi_value_site_uv">-</span></span>
           <span id="busuanzi_container_page_pv"><span data-i18n="footer.views">Views</span>: <span id="busuanzi_value_page_pv">-</span></span>
@@ -1609,6 +1660,7 @@
       "about.lead": "我的研究聚焦多式联运、协同联运与水运系统中的 AI 驱动优化。",
       "about.body1": "研究方法包括运筹优化、数据挖掘、强化学习与偏好学习，服务于动态、协同的运输组织决策。应用场景涵盖公铁水货运网络、公共交通与共享出行、水运物流、港口作业以及低空空地协同物流。",
       "about.body2": "我博士毕业于代尔夫特理工大学，师从 Rudy R. Negenborn 教授和 Bilge Atasoy 博士；随后与 Oded Cats 教授、Shadi Sharif Azadeh 博士合作开展可持续多方式客运与共享出行研究。",
+      "about.railwayTalent": "入选中国铁道学会第九届铁路青年人才托举工程（2026–2028 年度）。",
       "tag.or": "运筹优化",
       "tag.rl": "强化学习",
       "tag.synchromodal": "协同联运货运",
@@ -1637,12 +1689,17 @@
       "appointments.whut.title": "武汉理工大学",
       "appointments.whut.body": "交通信息工程及控制硕士；航海技术 / 交通规划方向本科。",
       "publications.heading": "论文",
-      "publications.lead": "按最新论文在前展示；已有全文的论文题目可点击打开 PDF。",
+      "publications.lead": "论文按发表时间倒序展示。点击题目可打开全文 PDF 或出版社页面。",
       "publications.authorNote": "* 通讯作者。",
       "publications.pending": "全文待上线",
       "publications.scholarNote": "最新引用记录请查看 <a href=\"https://scholar.google.com/citations?hl=zh-CN&amp;user=KldVztcAAAAJ&amp;view_op=list_works&amp;sortby=pubdate\" target=\"_blank\" rel=\"noopener\">Google Scholar</a>。",
+      "pub34.citation": "Xi H., Hensher D. A., <strong>Zhang Y.*</strong>, Nelson J. D., Waller S. T. <em>Transportation Research Part C: Emerging Technologies</em>，196: 106189。2026 年 11 月 30 日在线发表。",
+      "pub34.review": "系统综述",
+      "pub33.citation": "Zhu S., Tan X., Liu Z., <strong>Zhang Y.*</strong>, Gan M., Liu X. 收录于 <em>Advancements and Innovations in Smart Transportation</em>（ICSTTE 2025），Lecture Notes in Electrical Engineering，1672: 161–168。2026 年 9 月 14 日在线发表。",
+      "pub33.type": "会议论文",
+      "pub32.citation": "<strong>Zhang Y.</strong>, Zhu S., Li Y., Tan X., Liu Z., Tang H., Gan M., Liu X., Ai R. <em>IET Intelligent Transport Systems</em>，20(1): e70302。2026 年 8 月 19 日在线发表。共同第一作者。",
       "pub29.title": "面向多主体参与的多式联运竞合方法研究综述",
-      "pub29.citation": "甘蜜，谭湘蓉，罗骁宇，<strong>张义萌*</strong>，朱舒阳，丁万斌，刘晓波，马霖. <em>交通运输工程与信息学报</em>，网络首发。",
+      "pub29.citation": "甘蜜，谭湘蓉，罗骁宇，<strong>张义萌*</strong>，朱舒阳，丁万斌，刘晓波，马霖. <em>交通运输工程与信息学报</em>，24(5): 60–80。",
       "pub28.title": "考虑图特征的时空交通需求集成预测模型",
       "pub28.citation": "游欣，甘蜜，<strong>张义萌*</strong>，蔡信豪，程靖怡. <em>交通运输工程与信息学报</em>，网络首发。",
       "pub23.title": "低空飞行器运行优化决策方法综述与展望",
@@ -1725,6 +1782,7 @@
       "ip1.line": "国家发明专利，编号：ZL2025115361994，第一发明人。",
       "honors.heading": "荣誉与学术服务",
       "honors.selected.title": "代表性荣誉",
+      "honors.railwayTalent": "入选中国铁道学会第九届铁路青年人才托举工程（2026–2028 年度）。<a href=\"https://www.crs.org.cn/kjjltzgg/37689.jhtml\" target=\"_blank\" rel=\"noopener\">入选公告</a>",
       "honors.item1": "四川省天府峨眉计划青年人才（原省青年千人），2025。",
       "honors.item2": "第 103 届美国交通运输研究委员会年会最佳学术论文奖，2024。<a href=\"assets/files/TRB_103rd_Best_Academic_Paper_Award.pdf\">获奖证明</a>",
       "honors.item3": "入选2024年度人才师资队伍培育系列“青苗计划”。",
@@ -1757,7 +1815,7 @@
       "contact.heading": "联系",
       "contact.email": "邮箱：yimengzhang@swjtu.edu.cn",
       "contact.address": "中国四川成都，西南交通大学交通运输与物流学院。",
-      "footer.updated": "© 2026 张义萌。最后更新：2026 年 7 月。",
+      "footer.updated": "© 2026 张义萌。最后更新：2026 年 12 月。",
       "footer.visitors": "访客",
       "footer.views": "访问量",
       "footer.top": "回到顶部"
